@@ -1,0 +1,7 @@
+{
+  "uuid": "blissira-drives@blissirahq.github.io",
+  "name": "Blissira Drive Hub",
+  "description": "Live Green/Yellow/Red sync status indicator for Google Drive, Dropbox, and Sync drives plus 1-click access to the This PC Drive Dashboard.",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "url": "https://github.com/BlissiraHQ/blissira-this-pc"
+}
